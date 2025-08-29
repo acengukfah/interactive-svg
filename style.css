@@ -1,0 +1,25 @@
+svg{
+  width: 50%;
+}
+
+/* Default style for all paths with the data-region attribute */
+svg path[data-region] {
+    fill: #EFEFEF;
+    transition: fill 0.3s ease;
+    cursor: pointer;
+}
+
+/* Style for clicked paths */
+svg path.clicked {
+    fill: #ff6347;
+}
+
+/* Hover style */
+svg path[data-region]:hover {
+    fill: #b3b3b3;
+}
+
+/* Hover style for a clicked path */
+svg path[data-region].clicked:hover {
+    fill: #e65135;
+}
